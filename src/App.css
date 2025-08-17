@@ -1,0 +1,213 @@
+/* General Styles for Title Container */
+.title-container {
+  display: flex;
+  flex-direction: column; /* Ensure logo and menu are stacked */
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: transparent; /* Removed black background */
+  position: relative;
+}
+
+.logo {
+  width: 350px; /* Increased logo size */
+  height: auto;
+  margin: 0 auto; /* Center the logo */
+}
+
+.title {
+  font-size: 3rem;
+  color: rgb(150, 213, 240);
+  -webkit-text-stroke: 2px white;
+}
+
+.hamburger-menu {
+  background: none;
+  border: none;
+  color: black; /* Changed to black for visibility */
+  font-size: 24px;
+  cursor: pointer;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+/* Pop-up Menu Styles */
+.menu-popup {
+  position: absolute;
+  top: 70px; /* Adjust based on header height */
+  right: 20px;
+  background-color: white; /* Light background for the menu */
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  width: 200px; /* Set menu width */
+  padding: 10px;
+  animation: fadeIn 0.3s ease-in-out; /* Smooth pop-up animation */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Menu Items */
+.menu-item {
+  padding: 10px 15px;
+  background-color: #f9f9f9; /* Light gray background */
+  margin: 5px 0;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #333;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.menu-item:hover {
+  background-color: #1e90ff; /* Blue hover effect */
+  color: rgb(239, 230, 230); /* White text on hover */
+  transform: scale(1.05); /* Slight zoom effect */
+}
+
+/* Hover Effect for Search Inputs and Buttons */
+input[type="text"]:hover,
+button:hover {
+  background-color: #f0f8ff; /* Light blue background on hover */
+  border-color: #1e90ff; /* Blue border on hover */
+  transition: all 0.2s ease-in-out;
+}
+
+button {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Retain Existing Design */
+input[type="text"],
+button {
+  border-radius: 5px;
+  padding: 10px;
+  font-size: 16px;
+  margin: 5px;
+}
+
+/* Ensure Hover Effects Do Not Affect Layout */
+input[type="text"]:focus,
+button:focus {
+  outline: none; /* Remove default focus outline */
+}
+
+/* Available Jobs Section */
+.available-jobs-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.jobs-title {
+  font-size: 1.8rem; /* Increased font size for better visibility */
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Job List Grid Layout */
+.job-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
+  gap: 20px; /* Added spacing between cards */
+}
+
+/* Individual Job Card */
+.job-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Shadow effect for better contrast */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Ensures consistent spacing */
+  transition: transform 0.2s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-5px); /* Subtle hover effect */
+}
+
+/* Job Header */
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-tag {
+  background-color: #e0f7fa;
+  color: #00796b;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 15px;
+}
+
+/* Job Details */
+.job-title {
+  font-size: 1.2rem;
+  margin: 0 0 10px;
+  color: #333;
+}
+
+.company-name {
+  color: #555;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.job-details p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Job Footer */
+.job-footer {
+  text-align: right;
+}
+
+.details-link {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.details-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+  .jobs-title {
+    font-size: 1.5rem;
+  }
+
+  .job-card {
+    padding: 15px;
+  }
+
+  .job-title {
+    font-size: 1rem;
+  }
+
+  .details-link {
+    font-size: 0.8rem;
+  }
+}
